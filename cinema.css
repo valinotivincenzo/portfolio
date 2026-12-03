@@ -52,8 +52,8 @@ h3{font-weight:650;letter-spacing:-.035em}
 .area-grid .tile::after{z-index:-1;background:linear-gradient(0deg,#101720 10%,#101720ba 50%,transparent),radial-gradient(ellipse at top right,#97795c68,transparent 75%)}
 .area-grid .tile:nth-child(2)::after{background:linear-gradient(0deg,#101720 10%,#1017209c 60%,transparent),radial-gradient(ellipse at top right,#49769baa,transparent 75%)}
 .area-grid .tile:nth-child(3)::after{background:linear-gradient(0deg,#101720 10%,#101720a0 60%,transparent),radial-gradient(ellipse at top right,#8d434f8c,transparent 75%)}
-.area-grid .tile:nth-child(4)::after{background:linear-gradient(0deg,#101720 10%,#1017209c 60%,transparent),radial-gradient(ellipse at top right,#724f9166,transparent 75%)}
-.area-grid .tile:nth-child(5)::after{background:linear-gradient(0deg,#101720 10%,#1017209c 60%,transparent),radial-gradient(ellipse at top right,#4b766c80,transparent 75%)}
+.area-grid .tile[href="galleria.html"]::after{background:linear-gradient(0deg,#101720 10%,#1017209c 60%,transparent),radial-gradient(ellipse at top right,#724f9166,transparent 75%)}
+.area-grid .tile[href="ricerca.html"]::after{background:linear-gradient(0deg,#101720 10%,#1017209c 60%,transparent),radial-gradient(ellipse at top right,#4b766c80,transparent 75%)}
 .area-grid .tile:nth-child(6)::after{background:linear-gradient(0deg,#101720 10%,#1017209c 60%,transparent),radial-gradient(ellipse at top right,#7e7f8566,transparent 75%)}
 .area-grid .tile-caption{position:relative;padding:28px 29px;width:100%}
 .area-grid .tile-caption h3{font:650 clamp(1.6rem,2.9vw,2.3rem)/1.1 var(--head);margin:10px 0}
